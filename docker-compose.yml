@@ -1,0 +1,8 @@
+services:
+  gateway:
+    build: .
+    image: audinue/gateway
+    ports:
+      - 80:80
+    command:
+      - foo.localhost=host.docker.internal:3000
